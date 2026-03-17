@@ -18,7 +18,9 @@
     "json": "^11.0.0",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.2.1",
+    "sslcommerz-lts": "^1.2.0",
     "token": "^0.1.0",
+    "uuid": "^13.0.0",
     "web": "^0.0.2"
   }
 }

@@ -5,6 +5,7 @@ import cors from 'cors'
 
 import ProductsRoutes from './Router/ProductsRoute.js'
 import userRoutes from './Router/userRoute.js'
+import paymentRoutes from './Router/PaymentRoute.js'
 
 
 const app = express()
@@ -29,5 +30,5 @@ ConactDb()
 
 app.use('/products',ProductsRoutes)
 app.use('/user',userRoutes)
-
+app.use('/carense',paymentRoutes)
 app.listen(prot)
